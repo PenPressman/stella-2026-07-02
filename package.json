@@ -1,0 +1,9 @@
+{
+  "name": "starfall-merge",
+  "version": "1.0.0",
+  "description": "A cosmic drop-and-merge physics game for the browser.",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+  <title>Starfall Merge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h1>STARFALL MERGE</h1>
+    <p class="tagline">Drop cosmic orbs — match them to build a blazing star.</p>
+
+    <div class="hud">
+      <div><span class="label">Score</span><span class="val" id="score">0</span></div>
+      <div><span class="label">Best</span><span class="val" id="best">0</span></div>
+      <div class="next"><span class="label">Next</span><span class="val" id="next-name">Stardust</span></div>
+    </div>
+
+    <div class="stage">
+      <canvas id="game" width="420" height="620"></canvas>
+      <div class="overlay hidden" id="overlay">
+        <h2>The well overflowed!</h2>
+        <p>Final score</p>
+        <div class="big" id="overlay-score">0</div>
+        <button id="restart">Play again</button>
+      </div>
+    </div>
+
+    <p class="help">
+      Move your mouse (or finger) to aim, click/tap to drop.
+      Two orbs of the same kind merge into the next one up.
+      Don't let the pile rise above the dashed rim!
+    </p>
+  </div>
+
+  <script src="physics.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
